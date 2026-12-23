@@ -217,7 +217,7 @@
     "whyConsult": {
       "eyebrow": "Pourquoi consulter ?",
       "title": "Il n'existe pas une seule raison de consulter",
-      "description": "Certaines personnes traversent une période difficile. D'autres souhaitent identifier les blocages qui freinent leur évolution ou sortir de difficultés qui se répètent.",
+      "description": "Vous traversez une période difficile ? Vous ressentez le besoin de comprendre ce qui vous freine ou de sortir de situations qui se répètent ? Vous n'avez pas besoin d'attendre que vos difficultés deviennent insurmontables pour consulter.",
       "items": [
         {
           "icon": "brain",
@@ -250,8 +250,8 @@
     "approach": {
       "eyebrow": "Mon approche",
       "title": "Une prise en charge intégrative",
-      "description": "Je privilégie une prise en charge intégrative qui associe plusieurs courants thérapeutiques complémentaires. Chaque accompagnement est construit en fonction de votre histoire, de votre demande et de votre rythme.",
-      "ctaLabel": "Découvrir ma pratique",
+      "description": "Vos difficultés, votre histoire et votre fonctionnement vous sont propres. L'approche intégrative permet d'associer plusieurs méthodes thérapeutiques complémentaires pour construire un accompagnement adapté à votre situation, à vos besoins et à votre rythme.",
+      "ctaLabel": "Découvrir l'approche thérapeutique",
       "ctaHref": "/ma-pratique",
       "gallery": [
         {
@@ -303,7 +303,7 @@
       "eyebrow": "Les approches",
       "title": "Quatre courants, un seul accompagnement",
       "description": "Aucune méthode ne répond à elle seule à toutes les situations. Ces quatre approches sont mobilisées ensemble, en fonction de votre demande et de l'évolution de votre accompagnement.",
-      "ctaLabel": "Découvrir ma pratique en détail",
+      "ctaLabel": "Comprendre les différentes approches",
       "ctaHref": "/ma-pratique"
     },
     "about": {
