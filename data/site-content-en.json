@@ -449,9 +449,9 @@
     "intro": "You can book directly online by choosing the time slot that suits you.",
     "booking": {
       "title": "Book a slot",
-      "description": "Choose the day and time that works for you. Confirmation is immediate.",
-      "calendlyUrl": "https://calendly.com/karenschenck/echange-decouverte-vhc",
-      "ctaLabel": "Book an appointment"
+      "description": "Book your video consultation. For an in-person appointment in Antibes, please contact me directly.",
+      "calendlyUrl": "https://calendly.com/karenschenck/consultation-visio",
+      "ctaLabel": "Book a video consultation"
     },
     "practicalInfoTitle": "Practical information",
     "practicalInfo": [
