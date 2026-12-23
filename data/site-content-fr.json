@@ -485,9 +485,9 @@
     "intro": "Vous pouvez prendre rendez-vous directement en ligne en choisissant le créneau qui vous convient.",
     "booking": {
       "title": "Réserver un créneau",
-      "description": "Choisissez le jour et l'heure qui vous conviennent. La confirmation est immédiate.",
-      "calendlyUrl": "https://calendly.com/karenschenck/echange-decouverte-vhc",
-      "ctaLabel": "Prendre rendez-vous"
+      "description": "Réservez votre consultation en visioconférence. Pour une consultation au cabinet à Antibes, contactez-moi directement.",
+      "calendlyUrl": "https://calendly.com/karenschenck/consultation-visio",
+      "ctaLabel": "Réserver en visio"
     },
     "practicalInfoTitle": "Informations pratiques",
     "practicalInfo": [
