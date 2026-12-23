@@ -189,7 +189,7 @@
     "whyConsult": {
       "eyebrow": "Why seek therapy?",
       "title": "There is no single reason to start therapy",
-      "description": "Some people are going through a difficult period. Others want to identify what is holding them back, or break out of difficulties that keep repeating themselves.",
+      "description": "Are you going through a difficult period? Do you feel the need to understand what is holding you back or to break free from recurring difficulties? You do not have to wait until your difficulties become overwhelming to seek support.",
       "items": [
         {
           "icon": "brain",
@@ -222,8 +222,8 @@
     "approach": {
       "eyebrow": "My approach",
       "title": "An integrative approach",
-      "description": "I favour an integrative approach that combines several complementary therapeutic methods. Each course of therapy is shaped around your history, your needs and your own pace.",
-      "ctaLabel": "Discover my practice",
+      "description": "Your difficulties, your personal history and your ways of responding are unique to you. An integrative approach combines several complementary therapeutic methods to tailor your support to your circumstances, your needs and your own pace.",
+      "ctaLabel": "Discover the therapeutic approach",
       "ctaHref": "/ma-pratique",
       "gallery": [
         {
@@ -275,7 +275,7 @@
       "eyebrow": "The approaches",
       "title": "Four traditions, one course of therapy",
       "description": "No single method answers every situation. These four approaches are drawn on together, according to what you bring and how the work unfolds.",
-      "ctaLabel": "Read more about my practice",
+      "ctaLabel": "Explore the different approaches",
       "ctaHref": "/ma-pratique"
     },
     "about": {
