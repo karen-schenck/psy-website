@@ -55,7 +55,7 @@ export function Hero() {
 
             {locale === "fr" && (
               <p
-                className="mb-4 max-w-[36rem] font-display text-[clamp(1.35rem,1.05rem+1.1vw,2rem)] leading-[1.2] text-heading animate-in fade-in slide-in-from-bottom-4 fill-mode-both duration-700"
+                className="mb-4 max-w-[36rem] font-display font-bold text-[clamp(1.35rem,1.05rem+1.1vw,2rem)] leading-[1.2] text-heading animate-in fade-in slide-in-from-bottom-4 fill-mode-both duration-700"
                 style={{ animationDelay: "180ms" }}
               >
                 {hero.tagline}
