@@ -40,18 +40,16 @@ export function Hero() {
         <div className="grid items-center gap-y-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.95fr)] lg:gap-x-[clamp(2rem,4vw,5rem)]">
           {/* ── Copy ─────────────────────────────────────────────── */}
           <div className="lg:pb-16">
-            <p className="section-eyebrow mb-5 animate-in fade-in slide-in-from-bottom-4 fill-mode-both duration-700">
-              {hero.name}
-              {locale !== "fr" && (
-                <>
-                  <span className="mx-2 text-muted-foreground/60">·</span>
-                  <span className="text-muted-foreground">{hero.eyebrow}</span>
-                </>
-              )}
-            </p>
+            {locale !== "fr" && (
+              <p className="section-eyebrow mb-5 animate-in fade-in slide-in-from-bottom-4 fill-mode-both duration-700">
+                {hero.name}
+                <span className="mx-2 text-muted-foreground/60">·</span>
+                <span className="text-muted-foreground">{hero.eyebrow}</span>
+              </p>
+            )}
 
             <h1
-              className="mb-6 max-w-[16ch] font-display text-[clamp(2rem,1.3rem+2.6vw,3.5rem)] leading-[1.1] text-heading animate-in fade-in slide-in-from-bottom-4 fill-mode-both duration-700"
+              className={`mb-6 font-display leading-[1.1] animate-in fade-in slide-in-from-bottom-4 fill-mode-both duration-700 ${locale === "fr" ? "max-w-[20ch] text-[clamp(1.7rem,1.1rem+2.2vw,3rem)] text-accent" : "max-w-[16ch] text-[clamp(2rem,1.3rem+2.6vw,3.5rem)] text-heading"}`}
               style={{ animationDelay: "120ms" }}
             >
               {hero.title}
