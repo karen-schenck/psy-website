@@ -42,8 +42,12 @@ export function Hero() {
           <div className="lg:pb-16">
             <p className="section-eyebrow mb-5 animate-in fade-in slide-in-from-bottom-4 fill-mode-both duration-700">
               {hero.name}
-              <span className="mx-2 text-muted-foreground/60">·</span>
-              <span className="text-muted-foreground">{hero.eyebrow}</span>
+              {locale !== "fr" && (
+                <>
+                  <span className="mx-2 text-muted-foreground/60">·</span>
+                  <span className="text-muted-foreground">{hero.eyebrow}</span>
+                </>
+              )}
             </p>
 
             <h1
