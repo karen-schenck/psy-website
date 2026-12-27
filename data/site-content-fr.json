@@ -205,7 +205,7 @@
         },
         {
           "label": "Langues",
-          "value": "Français · Anglais"
+          "value": "Français"
         }
       ],
       "primaryCtaLabel": "Prendre rendez-vous",
@@ -283,7 +283,7 @@
         },
         {
           "label": "Langues",
-          "value": "Français · Anglais"
+          "value": "Français"
         },
         {
           "label": "Durée",
@@ -510,7 +510,7 @@
       },
       {
         "label": "Langues",
-        "value": "Français · Anglais"
+        "value": "Français"
       }
     ],
     "paymentTitle": "Moyens de paiement",
