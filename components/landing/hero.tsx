@@ -153,7 +153,7 @@ export function Hero() {
           {/* ── Portrait ─────────────────────────────────────────── */}
           <div className="relative flex justify-center self-end lg:justify-end">
             <div
-              className="relative mb-5 aspect-[4/5] w-full max-w-[21rem] overflow-hidden rounded-xl bg-panel ring-1 ring-border/50 shadow-[0_24px_50px_-32px_rgba(63,83,107,0.6)] sm:max-w-[24rem] lg:mb-8 lg:h-[min(62svh,42rem)] lg:w-[min(50svh,34rem)] lg:max-w-none animate-in fade-in fill-mode-both duration-1000"
+              className="relative mb-5 aspect-[4/5] w-full max-w-[21rem] overflow-hidden rounded-xl bg-panel ring-1 ring-border/50 sm:max-w-[24rem] lg:mb-8 lg:h-[min(62svh,42rem)] lg:w-[min(50svh,34rem)] lg:max-w-none animate-in fade-in fill-mode-both duration-1000"
               style={{ animationDelay: "180ms" }}
             >
               {/* The bloom lives inside the portrait's own box and drifts only
